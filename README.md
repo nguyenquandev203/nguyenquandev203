@@ -1,8 +1,5 @@
 <a href="https://nguyenquandev203.github.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-    <img src="banner-light.svg" alt="Nguyễn Anh Quân" width="100%">
-  </picture>
+  <img src="banner.svg" alt="Nguyễn Anh Quân, Frontend Developer" width="100%">
 </a>
 
 **Frontend Developer tại FPT Software.** Tôi làm web bằng Next.js, React và TypeScript, hiện phát triển một nền tảng tìm việc cho thị trường Nhật Bản.
