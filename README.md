@@ -1,6 +1,11 @@
-<a href="https://nguyenquandev203.github.io"><img src="banner.svg" alt="Nguyễn Anh Quân" width="100%"></a>
+<a href="https://nguyenquandev203.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+    <img src="banner-light.svg" alt="Nguyễn Anh Quân" width="100%">
+  </picture>
+</a>
 
-**Frontend Developer.** Tôi làm web bằng React, Next.js và TypeScript, và để ý giao diện tiếng Việt từ dấu mũ, dấu ngã trở đi.
+**Frontend Developer tại FPT Software.** Tôi làm web bằng Next.js, React và TypeScript, hiện phát triển một nền tảng tìm việc cho thị trường Nhật Bản.
 
 **[Xem portfolio](https://nguyenquandev203.github.io)**
 
